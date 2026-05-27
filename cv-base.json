@@ -1,0 +1,181 @@
+{
+  "personal": {
+    "name": "Rui Rego",
+    "title": "Staff Product Owner",
+    "location": "Portugal",
+    "phone": "+351 912335400",
+    "email": "ruimprego@proton.me",
+    "linkedin": "https://www.linkedin.com/in/ruimprego",
+    "github": ""
+  },
+  "biography": "I'm an individual who grew in the cozy place that is Portugal and have spent most of my professional career as a Front-End Developer. From the first time I worked with a Product Owner/Manager on, I knew that I wanted to take a step into the direction of that career's path, and there's no better time than now to make it happen!",
+  "summary": {
+    "base": "",
+    "variants": []
+  },
+  "experience": [
+    {
+      "company": "LastPass",
+      "position": "Staff Product Owner",
+      "location": "",
+      "startDate": "2025-10",
+      "endDate": null,
+      "bullets": [
+        "Promoted to Staff Product Owner to lead product strategy for the Web Cluster, including Vault and Browser Extension—one of the company's most critical product areas",
+        "Led product strategy and roadmap for Vault and Browser Extension, core products serving millions of users",
+        "Supported five cross-functional teams (three directly, two indirectly) with product vision, prioritization, and delivery",
+        "Took on leadership responsibilities within the Product Owner group, mentoring peers and driving best practices",
+        "Drove cross-team alignment and delivery planning across engineering, architecture, security, and leadership stakeholders",
+        "Collaborated with engineering, architecture, security, and leadership teams to ensure cohesive product delivery",
+        "Pioneered AI-assisted product workflows using Claude Code, Rovo, Jellyfish AI, and Copilot, transforming how the team approaches discovery, documentation, and backlog management",
+        "Championed AI tooling adoption across the Product Owner group, establishing best practices for AI-assisted product development",
+        "Leveraged AI tools to automate documentation, accelerate product discovery, and optimize backlog prioritization, significantly reducing manual overhead"
+      ]
+    },
+    {
+      "company": "LastPass",
+      "position": "Senior Product Owner",
+      "location": "",
+      "startDate": "2024-10",
+      "endDate": "2025-10",
+      "bullets": [
+        "Owned the web version of LastPass Vault product across two teams, leading initiatives from discovery through delivery",
+        "Led end-to-end product ownership for the Vault web application, driving discovery, definition, and delivery of key features",
+        "Collaborated closely with architects, directors, security, and privacy teams to define solutions and align priorities",
+        "Resolved cross-team conflicts and ensured alignment across engineering, security, and leadership stakeholders",
+        "Managed backlog prioritization and delivery planning for multiple teams, ensuring clear communication of priorities and expectations",
+        "Mentored other Product Owners in product practices, stakeholder management, and effective delivery strategies",
+        "Established foundations for AI-assisted workflows, identifying opportunities for automation and efficiency gains in product processes",
+        "Prepared the groundwork for AI tooling adoption that would later scale across the Product Owner group"
+      ]
+    },
+    {
+      "company": "Bosch",
+      "position": "Product Owner",
+      "location": "",
+      "startDate": "2023-10",
+      "endDate": "2024-10",
+      "bullets": [
+        "Led product vision and roadmap for ESItronic diagnostic software in the automotive sector, serving professional workshops across Europe",
+        "Owned product strategy for ESItronic, Bosch's flagship vehicle diagnostic and repair solution used by thousands of automotive technicians",
+        "Drove development of remote diagnostics capabilities, enabling workshops to diagnose and troubleshoot vehicles without physical presence",
+        "Collaborated with engineering, UX, and domain experts to define and prioritize features for automotive diagnostic workflows",
+        "Translated complex technical requirements into clear user stories, ensuring engineering teams had well-defined deliverables",
+        "Managed backlog prioritization and sprint planning across cross-functional teams, balancing stakeholder needs with technical constraints",
+        "Partnered with stakeholders across engineering, architecture, and business to align product roadmap with strategic goals",
+        "Identified opportunities to modernize product development processes, laying groundwork for AI-assisted diagnostics exploration"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Scrum Master",
+      "location": "",
+      "startDate": "2020-10",
+      "endDate": "2023-09",
+      "bullets": [
+        "Facilitated Scrum ceremonies including daily standups, sprint planning, retrospectives, and sprint reviews for cross-functional teams",
+        "Supported sprint organization and ensured teams met sprint commitments through effective planning and execution",
+        "Removed blockers and impediments, enabling teams to maintain velocity and deliver value consistently",
+        "Coached teams on Scrum practices, self-organization, and continuous improvement principles",
+        "Fostered a culture of transparency, inspection, and adaptation within and across teams",
+        "Collaborated with Product Owners and stakeholders to ensure clear backlog prioritization and sprint goals",
+        "Led team retrospectives that drove measurable process improvements and increased team efficiency",
+        "Mentored team members on agile methodologies, helping build high-performing, self-organizing teams",
+        "Championed process optimization and tooling improvements to enhance team collaboration and delivery",
+        "Built foundation for agile leadership that informed transition to Product Owner role"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Front-End Developer",
+      "location": "",
+      "startDate": "2018-11",
+      "endDate": "2023-09",
+      "bullets": [
+        "Spearheaded development of new features for Betfair's company-wide websites and tools, serving millions of users in the sports betting platform",
+        "Built and maintained large-scale front-end applications using React, TypeScript, and Redux for state management",
+        "Developed back-end services and APIs using Node.js, Java, and Spring Boot, enabling full-stack feature delivery",
+        "Collaborated with Product Owners to strategize development timelines, feature scoping, and delivery milestones",
+        "Partnered with cross-functional teams including design, QA, and product to deliver high-quality user experiences",
+        "Implemented responsive, performant web interfaces optimized for high-traffic, real-time betting environments",
+        "Contributed to code reviews, technical documentation, and knowledge sharing across the engineering team",
+        "Gained deep understanding of product development lifecycle from technical execution to stakeholder collaboration",
+        "Developed technical foundation and product intuition that enabled transition to Scrum Master and Product Owner roles",
+        "Built expertise in modern web development practices, preparing foundation for AI-assisted development workflows"
+      ]
+    },
+    {
+      "company": "SQA Consulting",
+      "position": "Software Engineer",
+      "location": "",
+      "startDate": "2018-01",
+      "endDate": "2018-08",
+      "bullets": [
+        "Engineered a name screening application for banks to assess individual eligibility for bank account ownership",
+        "Built compliance-focused web application using C# and Angular, supporting financial institution onboarding workflows",
+        "Developed features for identity verification and risk assessment in the banking/fintech domain",
+        "Collaborated with stakeholders to understand regulatory requirements and translate them into technical solutions",
+        "Gained early exposure to fintech compliance and risk management that informed later product work"
+      ]
+    },
+    {
+      "company": "Prozis",
+      "position": "Front-End Developer",
+      "location": "",
+      "startDate": "2017-03",
+      "endDate": "2017-12",
+      "bullets": [
+        "Created back-office modules and mobile applications for sports events management platform",
+        "Built responsive web interfaces and mobile-first features using Vue.js and TypeScript",
+        "Developed internal tools to streamline event management and operational workflows",
+        "Collaborated with design and product teams to deliver user-friendly interfaces for sports event coordination",
+        "Gained experience in full product development lifecycle from concept to deployment"
+      ]
+    },
+    {
+      "company": "Readiness IT",
+      "position": "System Analyst",
+      "location": "",
+      "startDate": "2016-06",
+      "endDate": "2017-02",
+      "bullets": [
+        "Analyzed business requirements and translated them into technical specifications for development teams",
+        "Supported system implementation and integration projects"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade de Aveiro",
+      "degree": "Novas Tecnologias da Comunicação",
+      "location": "Aveiro, Portugal",
+      "startDate": "2012-09",
+      "endDate": "2016-06",
+      "bullets": [
+        "Comprehensive studies across software development, design, development workflows, and project management",
+        "Built foundation in full product development lifecycle from concept to delivery"
+      ]
+    },
+    {
+      "institution": "Escola Secundária de Estarreja",
+      "degree": "Computer Studies",
+      "location": "Estarreja, Portugal",
+      "startDate": "2009-09",
+      "endDate": "2012-06",
+      "bullets": [
+        "Studies in programming, network management, and computer hardware",
+        "Early foundation in technical computing and software development"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["TypeScript", "JavaScript", "Java", "C#"],
+    "frameworks": ["React", "Redux", "Node.js", "Spring Boot", "Angular", "Vue.js"],
+    "infrastructure": [],
+    "databases": [],
+    "practices": ["Product Strategy", "Cross-functional Leadership", "Roadmap Planning", "Stakeholder Management", "AI-Assisted Workflows", "Backlog Management", "Product Discovery", "Sprint Planning", "Scrum/Agile", "Team Coaching", "Facilitation", "Requirements Analysis"],
+    "other": ["Claude Code", "Rovo", "Jellyfish AI", "GitHub Copilot", "Mentoring", "Cross-team Collaboration", "Self-organizing Teams"]
+  },
+  "projects": [],
+  "certifications": []
+}

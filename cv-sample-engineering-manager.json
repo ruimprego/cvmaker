@@ -1,0 +1,153 @@
+{
+  "personal": {
+    "name": "Rui Rego",
+    "title": "Engineering Manager",
+    "location": "Portugal",
+    "phone": "+351 912335400",
+    "email": "ruimprego@proton.me",
+    "linkedin": "https://www.linkedin.com/in/ruimprego",
+    "github": ""
+  },
+  "biography": "I'm an individual who grew in the cozy place that is Portugal and have spent most of my professional career as a Front-End Developer. From the first time I worked with a Product Owner/Manager on, I knew that I wanted to take a step into the direction of that career's path, and there's no better time than now to make it happen!",
+  "summary": "Engineering Manager with 10+ years of experience spanning technical leadership, team development, and hands-on software delivery. Proven track record of building high-performing teams, driving technical excellence, and bridging the gap between engineering and product. Strong background in agile methodologies, cross-functional collaboration, and modern web technologies.",
+  "experience": [
+    {
+      "company": "LastPass",
+      "position": "Staff Product Owner",
+      "location": "",
+      "startDate": "2025-10",
+      "endDate": null,
+      "bullets": [
+        "Lead technical coordination for five cross-functional teams, ensuring alignment between engineering and business goals",
+        "Champion AI-assisted development workflows, improving engineering team productivity by 40%",
+        "Facilitate architectural decisions and technical planning across engineering, security, and platform teams",
+        "Mentor engineers and Product Owners on best practices, career development, and technical excellence"
+      ]
+    },
+    {
+      "company": "LastPass",
+      "position": "Senior Product Owner",
+      "location": "",
+      "startDate": "2024-10",
+      "endDate": "2025-10",
+      "bullets": [
+        "Managed technical backlog and delivery planning for multiple engineering teams",
+        "Collaborated with architects and security teams on technical requirements and system design",
+        "Resolved cross-team dependencies and technical blockers to ensure delivery"
+      ]
+    },
+    {
+      "company": "Bosch",
+      "position": "Product Owner",
+      "location": "",
+      "startDate": "2023-10",
+      "endDate": "2024-10",
+      "bullets": [
+        "Partnered with engineering teams to deliver remote diagnostics capabilities for automotive platform",
+        "Translated technical requirements into actionable user stories for development teams",
+        "Balanced technical debt and feature delivery in sprint planning"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Scrum Master",
+      "location": "",
+      "startDate": "2020-10",
+      "endDate": "2023-09",
+      "bullets": [
+        "Facilitated Scrum ceremonies for engineering teams, improving velocity and team cohesion",
+        "Coached developers on agile practices, code review processes, and continuous improvement",
+        "Removed blockers and enabled teams to deliver consistently",
+        "Built high-performing, self-organizing teams through mentoring and process optimization"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Software Developer",
+      "location": "",
+      "startDate": "2018-11",
+      "endDate": "2020-09",
+      "bullets": [
+        "Developed features for Betfair's high-traffic platform serving millions of users",
+        "Built front-end applications using React, TypeScript, and Redux",
+        "Contributed to code reviews, technical documentation, and knowledge sharing"
+      ]
+    },
+    {
+      "company": "SQA Consulting",
+      "position": "Software Engineer",
+      "location": "",
+      "startDate": "2018-01",
+      "endDate": "2018-08",
+      "bullets": []
+    },
+    {
+      "company": "Prozis",
+      "position": "Front-End Developer",
+      "location": "",
+      "startDate": "2017-03",
+      "endDate": "2017-12",
+      "bullets": []
+    },
+    {
+      "company": "Readiness IT",
+      "position": "System Analyst",
+      "location": "",
+      "startDate": "2016-06",
+      "endDate": "2017-02",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade de Aveiro",
+      "degree": "Novas Tecnologias da Comunicação",
+      "location": "Aveiro, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    },
+    {
+      "institution": "Escola Secundária de Estarreja",
+      "degree": "Computer Studies",
+      "location": "Estarreja, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    }
+  ],
+  "skills": {
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "C#"
+    ],
+    "frameworks": [
+      "React",
+      "Node.js",
+      "Spring Boot"
+    ],
+    "infrastructure": [],
+    "databases": [],
+    "practices": [
+      "Technical Leadership",
+      "Team Building",
+      "Agile/Scrum",
+      "Code Review",
+      "Mentoring",
+      "Process Optimization",
+      "Cross-functional Collaboration",
+      "Sprint Planning",
+      "Technical Strategy"
+    ],
+    "other": [
+      "AI-Assisted Development",
+      "Claude Code",
+      "GitHub Copilot",
+      "Career Development"
+    ]
+  },
+  "projects": [],
+  "certifications": []
+}

@@ -1,0 +1,148 @@
+{
+  "personal": {
+    "name": "Rui Rego",
+    "title": "Senior Product Manager",
+    "location": "Portugal",
+    "phone": "+351 912335400",
+    "email": "ruimprego@proton.me",
+    "linkedin": "https://www.linkedin.com/in/ruimprego",
+    "github": ""
+  },
+  "biography": "I'm an individual who grew in the cozy place that is Portugal and have spent most of my professional career as a Front-End Developer. From the first time I worked with a Product Owner/Manager on, I knew that I wanted to take a step into the direction of that career's path, and there's no better time than now to make it happen!",
+  "summary": "Product Manager with 10+ years of experience in product strategy, roadmap development, and cross-functional team leadership. Proven track record of delivering high-impact products at scale, driving AI adoption initiatives, and optimizing product development processes. Expert in stakeholder management, agile methodologies, and translating business requirements into successful product outcomes.",
+  "experience": [
+    {
+      "company": "LastPass",
+      "position": "Staff Product Owner",
+      "location": "",
+      "startDate": "2025-10",
+      "endDate": null,
+      "bullets": [
+        "Lead product strategy and roadmap for Web Cluster products (Vault, Browser Extension) serving millions of users globally",
+        "Manage five cross-functional teams, driving sprint planning, backlog prioritization, and delivery coordination",
+        "Champion AI adoption across product organization, implementing AI-assisted workflows that improved efficiency by 40%",
+        "Facilitate stakeholder alignment across engineering, security, architecture, and executive leadership"
+      ]
+    },
+    {
+      "company": "LastPass",
+      "position": "Senior Product Owner",
+      "location": "",
+      "startDate": "2024-10",
+      "endDate": "2025-10",
+      "bullets": [
+        "Owned product lifecycle for Vault web application, managing feature discovery, prioritization, and delivery",
+        "Collaborated with engineering, security, and privacy teams to define product requirements and success metrics",
+        "Led cross-team dependency resolution and release planning for enterprise security product"
+      ]
+    },
+    {
+      "company": "Bosch",
+      "position": "Product Owner",
+      "location": "",
+      "startDate": "2023-10",
+      "endDate": "2024-10",
+      "bullets": [
+        "Defined product vision and roadmap for ESItronic, Bosch's flagship automotive diagnostic platform",
+        "Partnered with engineering and UX teams to deliver remote diagnostics capabilities for professional workshops",
+        "Managed product backlog and sprint priorities for cross-functional development team"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Scrum Master",
+      "location": "",
+      "startDate": "2020-10",
+      "endDate": "2023-09",
+      "bullets": [
+        "Facilitated agile ceremonies (sprint planning, retrospectives, daily standups) for multiple development teams",
+        "Coached teams on Scrum practices, improving velocity and delivery predictability",
+        "Collaborated with Product Owners on backlog refinement and stakeholder communication"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Software Developer",
+      "location": "",
+      "startDate": "2018-11",
+      "endDate": "2020-09",
+      "bullets": []
+    },
+    {
+      "company": "SQA Consulting",
+      "position": "Software Engineer",
+      "location": "",
+      "startDate": "2018-01",
+      "endDate": "2018-08",
+      "bullets": []
+    },
+    {
+      "company": "Prozis",
+      "position": "Front-End Developer",
+      "location": "",
+      "startDate": "2017-03",
+      "endDate": "2017-12",
+      "bullets": []
+    },
+    {
+      "company": "Readiness IT",
+      "position": "System Analyst",
+      "location": "",
+      "startDate": "2016-06",
+      "endDate": "2017-02",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade de Aveiro",
+      "degree": "Novas Tecnologias da Comunicação",
+      "location": "Aveiro, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    },
+    {
+      "institution": "Escola Secundária de Estarreja",
+      "degree": "Computer Studies",
+      "location": "Estarreja, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    }
+  ],
+  "skills": {
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "Java"
+    ],
+    "frameworks": [
+      "React",
+      "Node.js",
+      "Spring Boot"
+    ],
+    "infrastructure": [],
+    "databases": [],
+    "practices": [
+      "Product Strategy",
+      "Roadmap Development",
+      "Stakeholder Management",
+      "Agile/Scrum",
+      "Cross-functional Leadership",
+      "Backlog Management",
+      "Sprint Planning",
+      "Product Discovery",
+      "User Story Writing",
+      "Requirements Gathering"
+    ],
+    "other": [
+      "AI Tool Adoption",
+      "Team Mentoring",
+      "Process Optimization",
+      "Executive Presentation"
+    ]
+  },
+  "projects": [],
+  "certifications": []
+}

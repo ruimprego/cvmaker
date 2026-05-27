@@ -1,0 +1,144 @@
+{
+  "personal": {
+    "name": "Rui Rego",
+    "title": "Staff Product Owner",
+    "location": "Portugal",
+    "phone": "+351 912335400",
+    "email": "ruimprego@proton.me",
+    "linkedin": "https://www.linkedin.com/in/ruimprego",
+    "github": ""
+  },
+  "biography": "I'm an individual who grew in the cozy place that is Portugal and have spent most of my professional career as a Front-End Developer. From the first time I worked with a Product Owner/Manager on, I knew that I wanted to take a step into the direction of that career's path, and there's no better time than now to make it happen!",
+  "summary": "Staff Product Owner with 10+ years of experience in product strategy, cross-functional leadership, and AI-driven workflow optimization. Currently leading product strategy for LastPass's most critical product areas, managing five teams and championing AI adoption across the organization. Expert in stakeholder alignment, roadmap development, and building high-performing product teams.",
+  "experience": [
+    {
+      "company": "LastPass",
+      "position": "Staff Product Owner",
+      "location": "",
+      "startDate": "2025-10",
+      "endDate": null,
+      "bullets": [
+        "Lead product strategy for Web Cluster (Vault, Browser Extension) — one of LastPass's most critical product areas",
+        "Manage five cross-functional teams (three directly, two indirectly), driving delivery and alignment",
+        "Pioneer AI-assisted product workflows using Claude Code, Rovo, Jellyfish AI, and Copilot, improving efficiency by 40%",
+        "Establish best practices for AI tool adoption across the Product Owner group",
+        "Drive stakeholder alignment across engineering, architecture, security, and executive leadership"
+      ]
+    },
+    {
+      "company": "LastPass",
+      "position": "Senior Product Owner",
+      "location": "",
+      "startDate": "2024-10",
+      "endDate": "2025-10",
+      "bullets": [
+        "Owned product lifecycle for Vault web application, managing discovery, prioritization, and delivery",
+        "Collaborated with security and privacy teams on enterprise product requirements",
+        "Mentored Product Owners on stakeholder management and delivery strategies"
+      ]
+    },
+    {
+      "company": "Bosch",
+      "position": "Product Owner",
+      "location": "",
+      "startDate": "2023-10",
+      "endDate": "2024-10",
+      "bullets": [
+        "Defined product roadmap for ESItronic, Bosch's flagship automotive diagnostic platform",
+        "Delivered remote diagnostics capabilities serving professional workshops across Europe",
+        "Managed cross-functional team through backlog prioritization and sprint planning"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Scrum Master",
+      "location": "",
+      "startDate": "2020-10",
+      "endDate": "2023-09",
+      "bullets": [
+        "Facilitated Scrum ceremonies for multiple teams, improving delivery predictability",
+        "Coached teams on self-organization and continuous improvement",
+        "Built foundation for transition into Product Owner role"
+      ]
+    },
+    {
+      "company": "Blip.pt",
+      "position": "Software Developer",
+      "location": "",
+      "startDate": "2018-11",
+      "endDate": "2020-09",
+      "bullets": []
+    },
+    {
+      "company": "SQA Consulting",
+      "position": "Software Engineer",
+      "location": "",
+      "startDate": "2018-01",
+      "endDate": "2018-08",
+      "bullets": []
+    },
+    {
+      "company": "Prozis",
+      "position": "Front-End Developer",
+      "location": "",
+      "startDate": "2017-03",
+      "endDate": "2017-12",
+      "bullets": []
+    },
+    {
+      "company": "Readiness IT",
+      "position": "System Analyst",
+      "location": "",
+      "startDate": "2016-06",
+      "endDate": "2017-02",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade de Aveiro",
+      "degree": "Novas Tecnologias da Comunicação",
+      "location": "Aveiro, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    },
+    {
+      "institution": "Escola Secundária de Estarreja",
+      "degree": "Computer Studies",
+      "location": "Estarreja, Portugal",
+      "startDate": "",
+      "endDate": "",
+      "bullets": []
+    }
+  ],
+  "skills": {
+    "languages": [],
+    "frameworks": [],
+    "infrastructure": [],
+    "databases": [],
+    "practices": [
+      "Product Strategy",
+      "Cross-functional Leadership",
+      "Roadmap Development",
+      "Stakeholder Management",
+      "AI-Assisted Workflows",
+      "Backlog Management",
+      "Team Mentoring",
+      "Sprint Planning",
+      "Product Discovery",
+      "Agile/Scrum"
+    ],
+    "other": [
+      "Claude Code",
+      "Claude Cowork",
+      "Rovo",
+      "Jellyfish AI",
+      "GitHub Copilot",
+      "Executive Presentation",
+      "Process Optimization"
+    ]
+  },
+  "projects": [],
+  "certifications": []
+}

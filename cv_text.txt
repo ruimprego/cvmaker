@@ -1,0 +1,117 @@
+===========================================
+CV CONTENT - Fill in your details
+===========================================
+
+PERSONAL INFORMATION
+--------------------
+Name:
+Title: (e.g., "Senior Software Engineer")
+Location: (e.g., "London, United Kingdom")
+Phone:
+Email:
+LinkedIn:
+GitHub:
+
+PROFESSIONAL SUMMARY
+--------------------
+Base summary: (A paragraph describing who you are, years of experience, key strengths)
+
+Optional variants for different job types:
+- Leadership-focused summary
+- Technical-focused summary
+- etc.
+
+===========================================
+EXPERIENCE
+===========================================
+
+ROLE 1 (most recent)
+--------------------
+Company:
+Position:
+Location:
+Start Date (YYYY-MM):
+End Date (YYYY-MM, or "present"):
+
+BULLETS (add as many as you can - I'll pick the best ones per job):
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+ROLE 2
+-------
+Company:
+Position:
+Location:
+Start Date (YYYY-MM):
+End Date (YYYY-MM):
+
+BULLETS:
+1.
+2.
+3.
+4.
+5.
+6.
+
+ROLE 3
+-------
+Company:
+Position:
+Location:
+Start Date (YYYY-MM):
+End Date (YYYY-MM):
+
+BULLETS:
+1.
+2.
+3.
+4.
+
+(Past roles - fewer bullets is fine, older roles even less)
+
+===========================================
+EDUCATION
+===========================================
+Institution:
+Degree:
+Location:
+Start Date (YYYY-MM):
+End Date (YYYY-MM):
+
+BULLETS:
+- Relevant coursework
+- Notable achievements
+- etc.
+
+===========================================
+SKILLS
+===========================================
+Languages: (comma separated, e.g., "TypeScript, Python, Go")
+Frameworks:
+Infrastructure/Tools:
+Databases:
+Practices:
+Other:
+
+===========================================
+PROJECTS (optional)
+===========================================
+Name:
+Description:
+Technologies:
+Link:
+
+===========================================
+CERTIFICATIONS (optional)
+===========================================
+- Certification name, year
+
+===========================================
+END OF CV CONTENT
+===========================================
